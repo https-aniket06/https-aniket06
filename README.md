@@ -94,11 +94,6 @@ const aniket: DevProfile = {
 
 <br/>
 
-### 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=https-aniket06&bg_color=0d0221&color=00fff5&line=ff00e6&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph"/>
-</div>
 
 ### 🐍 Contribution Snake
 
